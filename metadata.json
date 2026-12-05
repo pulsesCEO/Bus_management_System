@@ -1,0 +1,6 @@
+{
+  "name": "Fleet Guardian - SchoolBus Manager",
+  "description": "Unified school transport operations platform with live GPS fleet tracking, student RFID manifests, routes & stops management, driver compliance, and automated parent WhatsApp/SMS alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
